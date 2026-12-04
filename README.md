@@ -7,7 +7,7 @@ Minimaler, anbieterunabhängiger Startpunkt für dein eigenes **PersonalOS** aus
 ## Ablauf & Prompts
 
 Die gestaltete Schritt-für-Schritt-Anleitung als PDF und alle Prompts zum Kopieren:  
-→ **[Schritt-für-Schritt-Anleitung als PDF (vincentmumme.de)](https://vincentmumme.de/ressourcen/personalos)**  
+→ **[Schritt-für-Schritt-Anleitung als PDF (vincentmumme.de)](https://vincentmumme.de/ressourcen/personalos-workshop)**  
 → **[WORKSHOP.md: Ablauf & Prompts](./WORKSHOP.md)**
 
 ## Schnellstart (Schritt 1)

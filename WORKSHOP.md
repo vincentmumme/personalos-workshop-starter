@@ -2,7 +2,7 @@
 
 **PersonalOS-Workshop · Vincent Mumme (mummentum)**
 
-> Alle Prompts funktionieren beim Mitmachen genauso wie beim späteren Nacharbeiten. Du kannst sie direkt aus dem [Anleitung-PDF](https://vincentmumme.de/ressourcen/personalos) oder hier kopieren.
+> Alle Prompts funktionieren beim Mitmachen genauso wie beim späteren Nacharbeiten. Du kannst sie direkt aus dem [Anleitung-PDF](https://vincentmumme.de/ressourcen/personalos-workshop) oder hier kopieren.
 
 ---
 
