@@ -1,12 +1,13 @@
 # PersonalOS · Workshop-Starter
 
-Minimaler, anbieterunabhängiger Startpunkt für dein eigenes **PersonalOS** aus dem Umsetzungsworkshop **„Dein PersonalOS“** (Vincent Mumme / mummentum · AI Explorer Club, 27.11.2026).
+Minimaler, anbieterunabhängiger Startpunkt für dein eigenes **PersonalOS** aus dem Workshop **„Dein PersonalOS“** (Vincent Mumme / mummentum).
 
 > **Die Idee:** Dein Kontext gehört dir, nicht einem KI-Anbieter. Ein Ordner aus lesbaren Markdown-Dateien, kombiniert mit **Obsidian** (Ansicht), **T3 Code** (Agenten-Oberfläche) und der **Composio CLI** (zentrale Tool-Schicht). Alles, was du darüber hinaus brauchst (z. B. eigene Ordner für Finanzen, Health oder Content), baust du gemeinsam mit deinem Agenten aus.
 
 ## Ablauf & Prompts
 
-Alle Prompts aus der Workshop-Anleitung stehen auch hier bereit:  
+Die gestaltete Schritt-für-Schritt-Anleitung als PDF und alle Prompts zum Kopieren:  
+→ **[Schritt-für-Schritt-Anleitung als PDF (vincentmumme.de)](https://vincentmumme.de/ressourcen/personalos)**  
 → **[WORKSHOP.md: Ablauf & Prompts](./WORKSHOP.md)**
 
 ## Schnellstart (Schritt 1)

@@ -1,8 +1,8 @@
 # Ablauf & Prompts: Dein PersonalOS
 
-**Umsetzungsworkshop AI Explorer Club · 27.11.2026 · Vincent Mumme (mummentum)**
+**PersonalOS-Workshop · Vincent Mumme (mummentum)**
 
-> Alle Prompts funktionieren im Workshop genauso wie später beim Nacharbeiten. Du kannst sie direkt aus dem Anleitung-PDF oder hier kopieren.
+> Alle Prompts funktionieren beim Mitmachen genauso wie beim späteren Nacharbeiten. Du kannst sie direkt aus dem [Anleitung-PDF](https://vincentmumme.de/ressourcen/personalos) oder hier kopieren.
 
 ---
 
